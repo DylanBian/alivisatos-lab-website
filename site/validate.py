@@ -103,6 +103,8 @@ assert len(sel) == len(selected)
 # 2025 on except Quantum Information Science; bold only for the first author and Paul Alivisatos.
 areas_shown = [sec.get('id') for sec in proot.xpath('.//section[contains(@class,"ag-site-area")]')]
 assert areas_shown and areas_shown[0] == 'selected-lctem', areas_shown
+sel_details = proot.xpath('.//section[contains(@class,"ag-site-selected")]/details')
+assert len(sel_details) == 1 and sel_details[0].get('open') is None, 'Selected Publications: one collapsible block, closed by default'
 for p in selected:
     assert 'alivisatos' in p['authors'][-1].casefold() or p.get('last_author_exception'), p['doi']
     assert p['area'] == 'quantum' or int(p['year']) >= 2025, p['doi']

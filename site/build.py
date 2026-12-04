@@ -362,11 +362,13 @@ def selected_block():
                          f'<h3 class="ag-site-area-heading" id="selected-heading-{area}">{esc(label)}</h3>'
                          f'<a class="ag-site-area-link" href="{SITE}/research/#{area}">About this research area →</a>'
                          f'<ul>{"".join(render_selected_paper(p) for p in papers)}</ul></section>')
+    # Collapsible, closed when the page opens (Dylan, 2026-12-03)
     return ('<!-- AUTO:selected:START --><section class="ag-site-selected" aria-labelledby="selected-heading">'
-            f'<header><span class="ag-site-eyebrow">Since {min(int(p["year"]) for p, _ in eligible)}</span><h2 class="ag-site-selected-heading" id="selected-heading">Selected Publications</h2>'
-            '</header>'
+            '<details class="ag-site-selected-details">'
+            f'<summary><span class="ag-site-eyebrow">Since {min(int(p["year"]) for p, _ in eligible)}</span><h2 class="ag-site-selected-heading" id="selected-heading">Selected Publications</h2>'
+            '</summary><div class="ag-site-selected-body">'
             f'<nav class="ag-site-jumps" aria-label="Research areas">{"".join(jumps)}</nav>' + ''.join(area_html) +
-            '</section><!-- AUTO:selected:END -->')
+            '</div></details></section><!-- AUTO:selected:END -->')
 
 
 def bold_members(rec):

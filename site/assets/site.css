@@ -125,6 +125,12 @@
 .ag-site-root .ag-site-eyebrow { color: var(--ag-maroon); font-size: .74rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .ag-site-root .ag-site-selected-heading { margin: 4px 0 6px; color: var(--ag-maroon); font-size: clamp(1.7rem, 4vw, 2.2rem); font-weight: 400; line-height: 1.15; }
 .ag-site-root .ag-site-selected-lede { margin: 0; color: var(--ag-muted); line-height: 1.55; }
+.ag-site-root .ag-site-selected-details summary { display: block; position: relative; padding-right: 2.4rem; cursor: pointer; list-style: none; }
+.ag-site-root .ag-site-selected-details summary::-webkit-details-marker { display: none; }
+.ag-site-root .ag-site-selected-details summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 11px; height: 11px; border-right: 2px solid var(--ag-maroon); border-bottom: 2px solid var(--ag-maroon); transform: translateY(-75%) rotate(45deg); transition: transform .2s ease; }
+.ag-site-root .ag-site-selected-details[open] summary::after { transform: translateY(-25%) rotate(-135deg); }
+.ag-site-root .ag-site-selected-details summary:focus-visible { outline: 2px solid var(--ag-maroon); outline-offset: 4px; border-radius: 4px; }
+.ag-site-root .ag-site-selected-body { display: grid; gap: 18px; margin-top: 18px; }
 .ag-site-root .ag-site-jumps { display: flex; flex-wrap: wrap; gap: 8px; }
 .ag-site-root .ag-site-area { display: grid; gap: 2px; scroll-margin-top: 110px; }
 .ag-site-root .ag-site-area-heading { margin: 8px 0 0; color: var(--ag-ink); font-size: 1.2rem; font-weight: 500; line-height: 1.3; }
