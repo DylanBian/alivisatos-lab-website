@@ -2,6 +2,15 @@
 
 Record every publish: date (UTC), page, Actions run link, public-check result.
 
+## 2026-12-03
+
+### 02:03 UTC (Dec 4) publish run 47248525649 (publications)
+- Added Lyu, Z. et al. "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions", Nature 2026,
+  https://doi.org/10.1038/s41586-026-11291-z (online 2026-12-02; print issue 2026-12-10, volume and pages not yet
+  assigned). Authors from Crossref. Entry #491, tagged Electron Microscopy in Liquid, electron microscopy, machine
+  learning and automation (from the title). Not in Selected Publications (last author Qian Chen). Read back identical;
+  checked as a visitor.
+
 ## 2026-10-23
 
 ### 19:41-19:43 UTC publish runs 40013376898 (members), 40013564999 (alumni)
