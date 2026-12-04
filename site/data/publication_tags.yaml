@@ -9722,3 +9722,21 @@
     confidence: medium
     evidence: catalytically active sites for the oxygen reduction reaction
   reviewed: tagged 2026-10-20 (new paper)
+- id: p0507
+  doi: 10.1038/s41586-026-11291-z
+  tag_source: ai
+  basis: title
+  areas:
+  - tag: lctem
+    confidence: high
+    evidence: liquid-cell electron tomography
+  materials: []
+  approaches:
+  - tag: electron-microscopy
+    confidence: high
+    evidence: liquid-cell electron tomography
+  - tag: ml-automation
+    confidence: medium
+    evidence: Autonomous liquid-cell electron tomography
+  applications: []
+  reviewed: tagged 2026-12-03 (new paper; Nature, published online 2026-12-02)
