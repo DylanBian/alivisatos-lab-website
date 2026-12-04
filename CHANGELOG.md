@@ -4,6 +4,10 @@ Record every publish: date (UTC), page, Actions run link, public-check result.
 
 ## 2026-12-03
 
+### 02:07 UTC (Dec 4) publish run 47249127451 (publications)
+- Selected Publications is a collapsible block (`<details>`), closed when the page opens; click the heading to open
+  (Dylan). Checked as a visitor: closed on load, opens on click.
+
 ### 02:03 UTC (Dec 4) publish run 47248525649 (publications)
 - Added Lyu, Z. et al. "Autonomous liquid-cell electron tomography for 4D nanoparticle reactions", Nature 2026,
   https://doi.org/10.1038/s41586-026-11291-z (online 2026-12-02; print issue 2026-12-10, volume and pages not yet
